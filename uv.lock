@@ -336,8 +336,8 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "antlr4-python3-runtime", specifier = ">=4.13.2" },
-    { name = "pydantic", specifier = ">=2.12.5" },
+    { name = "antlr4-python3-runtime", specifier = ">=4.13.2,<5.0.0" },
+    { name = "pydantic", specifier = ">=2.12.5,<3.0.0" },
 ]
 
 [package.metadata.requires-dev]
