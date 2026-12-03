@@ -45,7 +45,7 @@ pipeline {
             }
         }
 
-        stage('Static analysis') {
+        stage('Static Analysis') {
             environment {
                 VIRTUAL_ENV="${WORKSPACE}/.venv"
                 PATH="${VIRTUAL_ENV}/bin:${PATH}"
@@ -55,6 +55,7 @@ pipeline {
                     sh 'ruff format --check --diff .'
                     sh 'ruff check .'
                     sh 'ty check .'
+                    sh 'prek run --all-files'
                 }
             }
             post {
