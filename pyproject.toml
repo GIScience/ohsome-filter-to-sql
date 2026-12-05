@@ -4,7 +4,7 @@ version = "0.16.0"
 authors = [{name="HeiGIT ohsome team", email="ohsome@heigit.org"}]
 description = "Translate ohsome API filter to SQL WHERE clause ready to be used with ohsomeDB"
 readme = "README.md"
-requires-python = ">=3.13,<3.15"
+requires-python = ">=3.15,<3.16"
 classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
