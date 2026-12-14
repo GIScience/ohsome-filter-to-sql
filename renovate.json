@@ -18,5 +18,13 @@
   "pre-commit": {
     "enabled": true,
     "automerge": true
-  }
+  },
+  "packageRules": [
+    {
+      "groupName": "python",
+      "matchDepNames": [
+        "python"
+      ]
+    }
+  ]
 }
