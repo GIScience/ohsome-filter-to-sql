@@ -1,5 +1,9 @@
 # Changelog
 
+## Release 0.16.1
+
+* deps: upgrade depedencies (a561e8d, 9529651)
+
 ## Release 0.16.0
 
 * docs: update various parts of the readme (e508f92)
