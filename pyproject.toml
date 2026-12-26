@@ -30,7 +30,7 @@ Issues = "https://github.com/GIScience/ohsome-filter-to-sql/issues"
 Changelog = "https://github.com/GIScience/ohsome-filter-to-sql/blob/main/CHANGELOG.md"
 
 [build-system]
-requires = ["uv_build>=0.13.13,<0.14.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 [project.scripts]
