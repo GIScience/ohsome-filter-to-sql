@@ -1,16 +1,16 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
       - id: ruff
       - id: ruff-format
         args: ["--check", "--diff"]
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.15
+    rev: 0.14.0
     hooks:
       - id: uv-lock
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: v1.4.0
+    rev: v1.5.0
     hooks:
       - id: ty
   - repo: https://github.com/renovatebot/pre-commit-hooks
